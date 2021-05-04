@@ -150,146 +150,146 @@ Below you can find a complete list of all configuration keys, along with a descr
 
 Configuration key|Description|Default developer
 ---|---|---
-`migrations`|description|`Shomisha\Crudly\Developers\Migration\MigrationDeveloper`
-`migrations.up-method`|description|`Shomisha\Crudly\Developers\Migration\UpMethodDeveloper`
-`migrations.fields`|description|`Shomisha\Crudly\Developers\Migration\MigrationFieldsDeveloper`
-`migrations.down-method`|description|`Shomisha\Crudly\Developers\Migration\DownMethodDeveloper`
-`model`|description|`Shomisha\Crudly\Developers\Model\ModelDeveloper`
-`model.soft-deletion`|description|`Shomisha\Crudly\Developers\Model\SoftDeletionDeveloper`
-`model.casts`|description|`Shomisha\Crudly\Developers\Model\CastsDeveloper`
-`model.relationships`|description|`Shomisha\Crudly\Developers\Model\RelationshipDeveloper`
-`policy`|description|`Shomisha\Crudly\Developers\Crud\PolicyDeveloper`
-`web.form-request`|description|`Shomisha\Crudly\Developers\Crud\Web\FormRequest\WebFormRequestDeveloper`
-`web.form-request.methods.authorize`|description|`Shomisha\Crudly\Developers\NullMethodDeveloper`
-`web.form-request.methods.rules`|description|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\FormRequest\Rules\RulesMethodDeveloper`
-`web.form-request.methods.rules.special`|description|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\FormRequest\Rules\SpecialRulesDeveloper`
-`web.form-request.methods.rules.validation`|description|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\Validation\PropertyValidationRulesDeveloper`
-`web.controller`|description|`Shomisha\Crudly\Developers\Crud\Web\CrudControllerDeveloper`
-`web.controller.index`|description|`Shomisha\Crudly\Developers\Crud\Web\Index\IndexDeveloper`
-`web.controller.index.arguments`|description|
-`web.controller.index.load`|description|`Shomisha\Crudly\Developers\NullDeveloper`
-`web.controller.index.authorization`|description|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\InvokeAuthorizationDeveloper`
-`web.controller.index.main`|description|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\Load\PaginateDeveloper`
-`web.controller.index.response`|description|`Shomisha\Crudly\Developers\Crud\Web\Index\ResponseDeveloper`
-`web.controller.show`|description|`Shomisha\Crudly\Developers\Crud\Web\Show\ShowDeveloper`
-`web.controller.show.arguments`|description|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\ImplicitBindArgumentsDeveloper`
-`web.controller.show.load`|description|`Shomisha\Crudly\Developers\NullDeveloper`
-`web.controller.show.authorization`|description|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\InvokeAuthorizationDeveloper`
-`web.controller.show.main`|description|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\LoadRelationshipsDeveloper`
-`web.controller.show.response`|description|`Shomisha\Crudly\Developers\Crud\Web\Show\ResponseDeveloper`
-`web.controller.create`|description|`Shomisha\Crudly\Developers\Crud\Web\Create\CreateDeveloper`
-`web.controller.create.arguments`|description|
-`web.controller.create.load`|description|`Shomisha\Crudly\Developers\NullDeveloper`
-`web.controller.create.authorization`|description|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\InvokeAuthorizationDeveloper`
-`web.controller.create.main`|description|`Shomisha\Crudly\Developers\Crud\Web\Create\InstantiatePlaceholderAndLoadDependencies`
-`web.controller.create.main.instantiate`|description|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\InstantiateDeveloper`
-`web.controller.create.main.load-dependencies`|description|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\LoadDependenciesDeveloper`
-`web.controller.create.response`|description|`Shomisha\Crudly\Developers\Crud\Web\Create\ResponseDeveloper`
-`web.controller.store`|description|`Shomisha\Crudly\Developers\Crud\Web\Store\StoreDeveloper`
-`web.controller.store.arguments`|description|`Shomisha\Crudly\Developers\Crud\Web\Store\FormRequestArgumentDeveloper`
-`web.controller.store.load`|description|`Shomisha\Crudly\Developers\NullDeveloper`
-`web.controller.store.authorization`|description|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\InvokeAuthorizationDeveloper`
-`web.controller.store.main`|description|`Shomisha\Crudly\Developers\Crud\Web\Store\ValidateFillAndSaveDeveloper`
-`web.controller.store.main.validate`|description|`Shomisha\Crudly\Developers\NullDeveloper`
-`web.controller.store.main.instantiate`|description|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\InstantiateDeveloper`
-`web.controller.store.main.fill`|description|`Shomisha\Crudly\Developers\Crud\Web\Store\Fill\FillFieldsSeparatelyDeveloper`
-`web.controller.store.main.save`|description|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\InvokeModelMethodDeveloper`
-`web.controller.store.response`|description|`Shomisha\Crudly\Developers\Crud\Web\Store\ResponseDeveloper`
-`web.controller.edit`|description|`Shomisha\Crudly\Developers\Crud\Web\Edit\EditDeveloper`
-`web.controller.edit.arguments`|description|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\ImplicitBindArgumentsDeveloper`
-`web.controller.edit.load`|description|`Shomisha\Crudly\Developers\NullDeveloper`
-`web.controller.edit.authorization`|description|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\InvokeAuthorizationDeveloper`
-`web.controller.edit.main`|description|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\LoadDependenciesDeveloper`
-`web.controller.edit.response`|description|`Shomisha\Crudly\Developers\Crud\Web\Edit\ResponseDeveloper`
-`web.controller.update`|description|`Shomisha\Crudly\Developers\Crud\Web\Update\UpdateDeveloper`
-`web.controller.update.arguments`|description|`Shomisha\Crudly\Developers\Crud\Web\Store\FormRequestArgumentDeveloper`, `Shomisha\Crudly\Developers\Crud\PartialDevelopers\ImplicitBindArgumentsDeveloper`
-`web.controller.update.load`|description|`Shomisha\Crudly\Developers\NullDeveloper`
-`web.controller.update.authorization`|description|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\InvokeAuthorizationDeveloper`
-`web.controller.update.main`|description|`Shomisha\Crudly\Developers\Crud\Web\Update\ValidateFillAndUpdateDeveloper`
-`web.controller.update.main.validate`|description|`Shomisha\Crudly\Developers\NullDeveloper`
-`web.controller.update.main.fill`|description|`Shomisha\Crudly\Developers\Crud\Web\Store\Fill\FillFieldsSeparatelyDeveloper`
-`web.controller.update.main.update`|description|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\InvokeModelMethodDeveloper`
-`web.controller.update.response`|description|`Shomisha\Crudly\Developers\Crud\Web\Update\ResponseDeveloper`
-`web.controller.destroy`|description|`Shomisha\Crudly\Developers\Crud\Web\Destroy\DestroyDeveloper`
-`web.controller.destroy.arguments`|description|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\ImplicitBindArgumentsDeveloper`
-`web.controller.destroy.load`|description|`Shomisha\Crudly\Developers\NullDeveloper`
-`web.controller.destroy.authorization`|description|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\InvokeAuthorizationDeveloper`
-`web.controller.destroy.main`|description|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\InvokeModelMethodDeveloper`
-`web.controller.destroy.response`|description|`Shomisha\Crudly\Developers\Crud\Web\Destroy\ResponseDeveloper`
-`web.controller.force-delete`|description|`Shomisha\Crudly\Developers\Crud\Web\ForceDelete\ForceDeleteDeveloper`
-`web.controller.force-delete.arguments`|description|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\ImplicitBindArgumentsDeveloper`
-`web.controller.force-delete.load`|description|`Shomisha\Crudly\Developers\NullDeveloper`
-`web.controller.force-delete.authorization`|description|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\InvokeAuthorizationDeveloper`
-`web.controller.force-delete.main`|description|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\InvokeModelMethodDeveloper`
-`web.controller.force-delete.response`|description|`Shomisha\Crudly\Developers\Crud\Web\ForceDelete\ResponseDeveloper`
-`web.controller.restore`|description|`Shomisha\Crudly\Developers\Crud\Web\Restore\RestoreDeveloper`
-`web.controller.restore.arguments`|description|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\ModelKeyArgumentDeveloper`
-`web.controller.restore.load`|description|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\Load\LoadByPrimaryKeyDeveloper`
-`web.controller.restore.authorization`|description|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\InvokeAuthorizationDeveloper`
-`web.controller.restore.main`|description|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\InvokeModelMethodDeveloper`
-`web.controller.restore.response`|description|`Shomisha\Crudly\Developers\Crud\Web\Restore\ResponseDeveloper`
-`api.form-request`|description|`Shomisha\Crudly\Developers\Crud\Api\FormRequest\ApiFormRequestDeveloper`
-`api.form-request.methods.authorize`|description|`Shomisha\Crudly\Developers\NullMethodDeveloper`
-`api.form-request.methods.rules`|description|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\FormRequest\Rules\RulesMethodDeveloper`
-`api.form-request.methods.rules.special`|description|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\FormRequest\Rules\SpecialRulesDeveloper`
-`api.form-request.methods.rules.validation`|description|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\Validation\PropertyValidationRulesDeveloper`
-`api.resource`|description|`Shomisha\Crudly\Developers\Crud\Api\Resource\ApiResourceDeveloper`
-`api.resource.to-array-method`|description|`Shomisha\Crudly\Developers\Crud\Api\Resource\ToArrayMethodDeveloper`
-`api.resource.property-resource-mapping`|description|`Shomisha\Crudly\Developers\Crud\Api\Resource\PropertyResourceMappingDeveloper`
-`api.controller`|description|`Shomisha\Crudly\Developers\Crud\Api\CrudControllerDeveloper`
-`api.controller.index`|description|`Shomisha\Crudly\Developers\Crud\Api\Index\IndexDeveloper`
-`api.controller.index.arguments`|description|
-`api.controller.index.load`|description|`Shomisha\Crudly\Developers\NullDeveloper`
-`api.controller.index.authorization`|description|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\InvokeAuthorizationDeveloper`
-`api.controller.index.main`|description|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\Load\PaginateDeveloper`
-`api.controller.index.response`|description|`Shomisha\Crudly\Developers\Crud\Api\Index\ResponseDeveloper`
-`api.controller.show`|description|`Shomisha\Crudly\Developers\Crud\Api\Show\ShowDeveloper`
-`api.controller.show.arguments`|description|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\ImplicitBindArgumentsDeveloper`
-`api.controller.show.load`|description|`Shomisha\Crudly\Developers\NullDeveloper`
-`api.controller.show.authorization`|description|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\InvokeAuthorizationDeveloper`
-`api.controller.show.main`|description|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\LoadRelationshipsDeveloper`
-`api.controller.show.response`|description|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\ReturnSingleResourceDeveloper`
-`api.controller.store`|description|`Shomisha\Crudly\Developers\Crud\Api\Store\StoreDeveloper`
-`api.controller.store.arguments`|description|`Shomisha\Crudly\Developers\Crud\Web\Store\FormRequestArgumentDeveloper`
-`api.controller.store.load`|description|`Shomisha\Crudly\Developers\NullDeveloper`
-`api.controller.store.authorization`|description|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\InvokeAuthorizationDeveloper`
-`api.controller.store.main`|description|`Shomisha\Crudly\Developers\Crud\Api\Store\InstantiateFillAndSaveDeveloper`
-`api.controller.store.main.validate`|description|`Shomisha\Crudly\Developers\NullDeveloper`
-`api.controller.store.main.instantiate`|description|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\InstantiateDeveloper`
-`api.controller.store.main.fill`|description|`Shomisha\Crudly\Developers\Crud\Web\Store\Fill\FillFieldsSeparatelyDeveloper`
-`api.controller.store.main.save`|description|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\InvokeModelMethodDeveloper`
-`api.controller.store.response`|description|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\ReturnSingleResourceDeveloper`
-`api.controller.update`|description|`Shomisha\Crudly\Developers\Crud\Api\Update\UpdateDeveloper`
-`api.controller.update.arguments`|description|`Shomisha\Crudly\Developers\Crud\Web\Store\FormRequestArgumentDeveloper`, `Shomisha\Crudly\Developers\Crud\PartialDevelopers\ImplicitBindArgumentsDeveloper`
-`api.controller.update.load`|description|`Shomisha\Crudly\Developers\NullDeveloper`
-`api.controller.update.authorization`|description|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\InvokeAuthorizationDeveloper`
-`api.controller.update.main`|description|`Shomisha\Crudly\Developers\Crud\Web\Update\ValidateFillAndUpdateDeveloper`
-`api.controller.update.main.validate`|description|`Shomisha\Crudly\Developers\NullDeveloper`
-`api.controller.update.main.fill`|description|`Shomisha\Crudly\Developers\Crud\Web\Store\Fill\FillFieldsSeparatelyDeveloper`
-`api.controller.update.main.update`|description|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\InvokeModelMethodDeveloper`
-`api.controller.update.response`|description|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\ReturnNoContentDeveloper`
-`api.controller.destroy`|description|`Shomisha\Crudly\Developers\Crud\Api\Destroy\DestroyDeveloper`
-`api.controller.destroy.arguments`|description|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\ImplicitBindArgumentsDeveloper`
-`api.controller.destroy.load`|description|`Shomisha\Crudly\Developers\NullDeveloper`
-`api.controller.destroy.authorization`|description|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\InvokeAuthorizationDeveloper`
-`api.controller.destroy.main`|description|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\InvokeModelMethodDeveloper`
-`api.controller.destroy.response`|description|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\ReturnNoContentDeveloper`
-`api.controller.force-delete`|description|`Shomisha\Crudly\Developers\Crud\Api\ForceDelete\ForceDeleteDeveloper`
-`api.controller.force-delete.arguments`|description|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\ImplicitBindArgumentsDeveloper`
-`api.controller.force-delete.load`|description|`Shomisha\Crudly\Developers\NullDeveloper`
-`api.controller.force-delete.authorization`|description|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\InvokeAuthorizationDeveloper`
-`api.controller.force-delete.main`|description|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\InvokeModelMethodDeveloper`
-`api.controller.force-delete.response`|description|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\ReturnNoContentDeveloper`
-`api.controller.restore`|description|`Shomisha\Crudly\Developers\Crud\Api\Restore\RestoreDeveloper`
-`api.controller.restore.arguments`|description|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\ModelKeyArgumentDeveloper`
-`api.controller.restore.load`|description|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\Load\LoadByPrimaryKeyDeveloper`
-`api.controller.restore.authorization`|description|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\InvokeAuthorizationDeveloper`
-`api.controller.restore.main`|description|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\InvokeModelMethodDeveloper`
-`api.controller.restore.response`|description|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\ReturnNoContentDeveloper`
-`factory`|description|`Shomisha\Crudly\Developers\Factory\FactoryClassDeveloper`
-`factory.model-property`|description|`Shomisha\Crudly\Developers\Factory\FactoryModelPropertyDeveloper`
-`factory.definition-method`|description|`Shomisha\Crudly\Developers\Factory\DefinitionMethodDeveloper`
-`factory.definition-fields`|description|`Shomisha\Crudly\Developers\Factory\FactoryDefinitionFieldDeveloper`
+`migrations`|Generates the migration class|`Shomisha\Crudly\Developers\Migration\MigrationDeveloper`
+`migrations.up-method`|Generates the migration up method|`Shomisha\Crudly\Developers\Migration\UpMethodDeveloper`
+`migrations.fields`|Generates the fields the migration creates|`Shomisha\Crudly\Developers\Migration\MigrationFieldsDeveloper`
+`migrations.down-method`|Generates the migration down method|`Shomisha\Crudly\Developers\Migration\DownMethodDeveloper`
+`model`|Generates the model|`Shomisha\Crudly\Developers\Model\ModelDeveloper`
+`model.soft-deletion`|Generates the model soft deletion code|`Shomisha\Crudly\Developers\Model\SoftDeletionDeveloper`
+`model.casts`|Generates the model `$casts` property|`Shomisha\Crudly\Developers\Model\CastsDeveloper`
+`model.relationships`|Generates the model relationship methods|`Shomisha\Crudly\Developers\Model\RelationshipDeveloper`
+`policy`|Generates the policy|`Shomisha\Crudly\Developers\Crud\PolicyDeveloper`
+`web.form-request`|Generates the web form request|`Shomisha\Crudly\Developers\Crud\Web\FormRequest\WebFormRequestDeveloper`
+`web.form-request.methods.authorize`|Generates the authorize method in the web form request|`Shomisha\Crudly\Developers\NullMethodDeveloper`
+`web.form-request.methods.rules`|Generates the rules method in the web form request|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\FormRequest\Rules\RulesMethodDeveloper`
+`web.form-request.methods.rules.special`|Generates special rules in the web form request|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\FormRequest\Rules\SpecialRulesDeveloper`
+`web.form-request.methods.rules.validation`|Generate basic rules in the web form request|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\Validation\PropertyValidationRulesDeveloper`
+`web.controller`|Generates the web controller|`Shomisha\Crudly\Developers\Crud\Web\CrudControllerDeveloper`
+`web.controller.index`|Generates the web controller index method|`Shomisha\Crudly\Developers\Crud\Web\Index\IndexDeveloper`
+`web.controller.index.arguments`|Generates the arguments for the web index method|
+`web.controller.index.load`|Generates the code for loading entities within the web index method|`Shomisha\Crudly\Developers\NullDeveloper`
+`web.controller.index.authorization`|Generates the code for running authorization inside the web index method|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\InvokeAuthorizationDeveloper`
+`web.controller.index.main`|Generates the main code of the web index method|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\Load\PaginateDeveloper`
+`web.controller.index.response`|Generates the code returning the web index method response|`Shomisha\Crudly\Developers\Crud\Web\Index\ResponseDeveloper`
+`web.controller.show`|Generates the web controller show method|`Shomisha\Crudly\Developers\Crud\Web\Show\ShowDeveloper`
+`web.controller.show.arguments`|Generates the arguments for the web show method|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\ImplicitBindArgumentsDeveloper`
+`web.controller.show.load`|Generates the code for loading entities within the web index method|`Shomisha\Crudly\Developers\NullDeveloper`
+`web.controller.show.authorization`|Generates the code for running authorization inside the web show method|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\InvokeAuthorizationDeveloper`
+`web.controller.show.main`|Generates the main code of the web show method|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\LoadRelationshipsDeveloper`
+`web.controller.show.response`|Generates the code returning the web show method response|`Shomisha\Crudly\Developers\Crud\Web\Show\ResponseDeveloper`
+`web.controller.create`|Generates the web create method|`Shomisha\Crudly\Developers\Crud\Web\Create\CreateDeveloper`
+`web.controller.create.arguments`|Generates the arguments for the web create method|
+`web.controller.create.load`|Generates the code for loading entities within the web create method|`Shomisha\Crudly\Developers\NullDeveloper`
+`web.controller.create.authorization`|Generates the code for running authorization within the web create method|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\InvokeAuthorizationDeveloper`
+`web.controller.create.main`|Generates the main code of the web create method|`Shomisha\Crudly\Developers\Crud\Web\Create\InstantiatePlaceholderAndLoadDependencies`
+`web.controller.create.main.instantiate`|Generates the code for creating a new model instance|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\InstantiateDeveloper`
+`web.controller.create.main.load-dependencies`|Generates the code for loading all entities needed to display the create page|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\LoadDependenciesDeveloper`
+`web.controller.create.response`|Generates the code returning the web create method response|`Shomisha\Crudly\Developers\Crud\Web\Create\ResponseDeveloper`
+`web.controller.store`|Generates the web store method|`Shomisha\Crudly\Developers\Crud\Web\Store\StoreDeveloper`
+`web.controller.store.arguments`|Generates the arguments for the web store method|`Shomisha\Crudly\Developers\Crud\Web\Store\FormRequestArgumentDeveloper`
+`web.controller.store.load`|Generates the code for loading entities inside the web store method|`Shomisha\Crudly\Developers\NullDeveloper`
+`web.controller.store.authorization`|Generates the code for running authorization within the web store method|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\InvokeAuthorizationDeveloper`
+`web.controller.store.main`|Generates the main code of the web store method|`Shomisha\Crudly\Developers\Crud\Web\Store\ValidateFillAndSaveDeveloper`
+`web.controller.store.main.validate`|Generates the code for validating input inside the web store method|`Shomisha\Crudly\Developers\NullDeveloper`
+`web.controller.store.main.instantiate`|Generates the code for creating a new model instance insite the web store method|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\InstantiateDeveloper`
+`web.controller.store.main.fill`|Generates the code for filling the newly created model instance within the web store method|`Shomisha\Crudly\Developers\Crud\Web\Store\Fill\FillFieldsSeparatelyDeveloper`
+`web.controller.store.main.save`|Generates the code for saving the newly created and filled model instance inside the web store method|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\InvokeModelMethodDeveloper`
+`web.controller.store.response`|Generates the code returning the web store method response|`Shomisha\Crudly\Developers\Crud\Web\Store\ResponseDeveloper`
+`web.controller.edit`|Generates the web edit method|`Shomisha\Crudly\Developers\Crud\Web\Edit\EditDeveloper`
+`web.controller.edit.arguments`|Generates the arguments for the web edit method|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\ImplicitBindArgumentsDeveloper`
+`web.controller.edit.load`|Generates the code for loading entities within the web edit method|`Shomisha\Crudly\Developers\NullDeveloper`
+`web.controller.edit.authorization`|Generates the code for running authorization within the web edit method|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\InvokeAuthorizationDeveloper`
+`web.controller.edit.main`|Generates the main code of the web edit method|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\LoadDependenciesDeveloper`
+`web.controller.edit.response`|Generates the code returning the response of the web edit method|`Shomisha\Crudly\Developers\Crud\Web\Edit\ResponseDeveloper`
+`web.controller.update`|Generates the web update method|`Shomisha\Crudly\Developers\Crud\Web\Update\UpdateDeveloper`
+`web.controller.update.arguments`|Generates the arguments for the web update method|`Shomisha\Crudly\Developers\Crud\Web\Store\FormRequestArgumentDeveloper`, `Shomisha\Crudly\Developers\Crud\PartialDevelopers\ImplicitBindArgumentsDeveloper`
+`web.controller.update.load`|Generates the code for loading entities inside the web update method|`Shomisha\Crudly\Developers\NullDeveloper`
+`web.controller.update.authorization`|Generates the code for running authorization inside the web update method|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\InvokeAuthorizationDeveloper`
+`web.controller.update.main`|Generates the main code of the web update method|`Shomisha\Crudly\Developers\Crud\Web\Update\ValidateFillAndUpdateDeveloper`
+`web.controller.update.main.validate`|Generates the code for validating input inside the web update method|`Shomisha\Crudly\Developers\NullDeveloper`
+`web.controller.update.main.fill`|Generates the code for filling the model inside the web update method|`Shomisha\Crudly\Developers\Crud\Web\Store\Fill\FillFieldsSeparatelyDeveloper`
+`web.controller.update.main.update`|Generates the code for persisting the updated model within the web update method|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\InvokeModelMethodDeveloper`
+`web.controller.update.response`|Generates the code returning the web update method response|`Shomisha\Crudly\Developers\Crud\Web\Update\ResponseDeveloper`
+`web.controller.destroy`|Generates the web update method|`Shomisha\Crudly\Developers\Crud\Web\Destroy\DestroyDeveloper`
+`web.controller.destroy.arguments`|Generates the arguments for the web destroy method|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\ImplicitBindArgumentsDeveloper`
+`web.controller.destroy.load`|Generates the code for loading entities within the web destroy method|`Shomisha\Crudly\Developers\NullDeveloper`
+`web.controller.destroy.authorization`|Generates the code for runnning authorization within the web destroy method|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\InvokeAuthorizationDeveloper`
+`web.controller.destroy.main`|Generates the main code of the web destroy method|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\InvokeModelMethodDeveloper`
+`web.controller.destroy.response`|Generates the code returning the web destroy method response|`Shomisha\Crudly\Developers\Crud\Web\Destroy\ResponseDeveloper`
+`web.controller.force-delete`|Generates the web force delete method|`Shomisha\Crudly\Developers\Crud\Web\ForceDelete\ForceDeleteDeveloper`
+`web.controller.force-delete.arguments`|Generates the arguments for the web force delete method|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\ImplicitBindArgumentsDeveloper`
+`web.controller.force-delete.load`|Generates the code for loading entities within the web force delete method|`Shomisha\Crudly\Developers\NullDeveloper`
+`web.controller.force-delete.authorization`|Generates the code for running authorization within the web force delete method|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\InvokeAuthorizationDeveloper`
+`web.controller.force-delete.main`|Generates the main code of the web force delete method|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\InvokeModelMethodDeveloper`
+`web.controller.force-delete.response`|Generates the code returning the response of the web force delete method|`Shomisha\Crudly\Developers\Crud\Web\ForceDelete\ResponseDeveloper`
+`web.controller.restore`|Generates the web restore method|`Shomisha\Crudly\Developers\Crud\Web\Restore\RestoreDeveloper`
+`web.controller.restore.arguments`|Generates the arguments for the web restore method|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\ModelKeyArgumentDeveloper`
+`web.controller.restore.load`|Generates the code for loading entities inside the web restore method|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\Load\LoadByPrimaryKeyDeveloper`
+`web.controller.restore.authorization`|Generates code for running authorization within the web restore method|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\InvokeAuthorizationDeveloper`
+`web.controller.restore.main`|Generates the main code of the web restore method|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\InvokeModelMethodDeveloper`
+`web.controller.restore.response`|Generates the code returning the web restore method response|`Shomisha\Crudly\Developers\Crud\Web\Restore\ResponseDeveloper`
+`api.form-request`|Generates the API form request|`Shomisha\Crudly\Developers\Crud\Api\FormRequest\ApiFormRequestDeveloper`
+`api.form-request.methods.authorize`|Generates the authorize method in the API form request|`Shomisha\Crudly\Developers\NullMethodDeveloper`
+`api.form-request.methods.rules`|Generates the rules method in the API form request|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\FormRequest\Rules\RulesMethodDeveloper`
+`api.form-request.methods.rules.special`|Generates special rules in the API form request|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\FormRequest\Rules\SpecialRulesDeveloper`
+`api.form-request.methods.rules.validation`|Generate basic rules in the API form request|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\Validation\PropertyValidationRulesDeveloper`
+`api.resource`|Generates the API resource|`Shomisha\Crudly\Developers\Crud\Api\Resource\ApiResourceDeveloper`
+`api.resource.to-array-method`|Generates the API resource `toArray` method|`Shomisha\Crudly\Developers\Crud\Api\Resource\ToArrayMethodDeveloper`
+`api.resource.property-resource-mapping`|Generates the model to API resource property mappings|`Shomisha\Crudly\Developers\Crud\Api\Resource\PropertyResourceMappingDeveloper`
+`api.controller`|Generates the API controller|`Shomisha\Crudly\Developers\Crud\Api\CrudControllerDeveloper`
+`api.controller.index`|Generates the API controller index method|`Shomisha\Crudly\Developers\Crud\Api\Index\IndexDeveloper`
+`api.controller.index.arguments`|Generates the arguments for the API index method|
+`api.controller.index.load`|Generates the code for loading entities within the API index method|`Shomisha\Crudly\Developers\NullDeveloper`
+`api.controller.index.authorization`|Generates the code for running authorization within the API index method|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\InvokeAuthorizationDeveloper`
+`api.controller.index.main`|Generates the main code of the API index method|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\Load\PaginateDeveloper`
+`api.controller.index.response`|Generates the code returning the API index method response|`Shomisha\Crudly\Developers\Crud\Api\Index\ResponseDeveloper`
+`api.controller.show`|Generates the API controller show method|`Shomisha\Crudly\Developers\Crud\Api\Show\ShowDeveloper`
+`api.controller.show.arguments`|Generates the arguments for the API show method|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\ImplicitBindArgumentsDeveloper`
+`api.controller.show.load`|Generates the code for loading entities inside the API show method|`Shomisha\Crudly\Developers\NullDeveloper`
+`api.controller.show.authorization`|Generates the code for running authorization within the API show method|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\InvokeAuthorizationDeveloper`
+`api.controller.show.main`|Generates the main code of the API show method|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\LoadRelationshipsDeveloper`
+`api.controller.show.response`|Generates the code returning the response of the API show method|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\ReturnSingleResourceDeveloper`
+`api.controller.store`|Generates the API store method|`Shomisha\Crudly\Developers\Crud\Api\Store\StoreDeveloper`
+`api.controller.store.arguments`|Generates the arguments for the API store method|`Shomisha\Crudly\Developers\Crud\Web\Store\FormRequestArgumentDeveloper`
+`api.controller.store.load`|Generates the code for loading entities inside the API store method|`Shomisha\Crudly\Developers\NullDeveloper`
+`api.controller.store.authorization`|Generates the code for running authorization inside the API store method|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\InvokeAuthorizationDeveloper`
+`api.controller.store.main`|Generates the main code of the API store method|`Shomisha\Crudly\Developers\Crud\Api\Store\InstantiateFillAndSaveDeveloper`
+`api.controller.store.main.validate`|Generates the code for validating input inside the API store method|`Shomisha\Crudly\Developers\NullDeveloper`
+`api.controller.store.main.instantiate`|Generates the code for creating a new model instance inside the API store method|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\InstantiateDeveloper`
+`api.controller.store.main.fill`|Generates the code for filling the newly created model instance inside the API store method|`Shomisha\Crudly\Developers\Crud\Web\Store\Fill\FillFieldsSeparatelyDeveloper`
+`api.controller.store.main.save`|Generates the code for saving the newly created model instance inside the API store method|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\InvokeModelMethodDeveloper`
+`api.controller.store.response`|Generates the code returning the API store method response|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\ReturnSingleResourceDeveloper`
+`api.controller.update`|Generates the API update method|`Shomisha\Crudly\Developers\Crud\Api\Update\UpdateDeveloper`
+`api.controller.update.arguments`|Generates the arguments for the API update method|`Shomisha\Crudly\Developers\Crud\Web\Store\FormRequestArgumentDeveloper`, `Shomisha\Crudly\Developers\Crud\PartialDevelopers\ImplicitBindArgumentsDeveloper`
+`api.controller.update.load`|Generates the code for loading entities inside the API update method|`Shomisha\Crudly\Developers\NullDeveloper`
+`api.controller.update.authorization`|Generates the code for running authorization within the API update method|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\InvokeAuthorizationDeveloper`
+`api.controller.update.main`|Generates the main code of the API update method|`Shomisha\Crudly\Developers\Crud\Web\Update\ValidateFillAndUpdateDeveloper`
+`api.controller.update.main.validate`|Generates the code for validating input inside the API update method|`Shomisha\Crudly\Developers\NullDeveloper`
+`api.controller.update.main.fill`|Generates the code for filling the model inside the API update method|`Shomisha\Crudly\Developers\Crud\Web\Store\Fill\FillFieldsSeparatelyDeveloper`
+`api.controller.update.main.update`|Generates the code for persisting changes inside the API update method|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\InvokeModelMethodDeveloper`
+`api.controller.update.response`|Generates the code returning the API update method response|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\ReturnNoContentDeveloper`
+`api.controller.destroy`|Generates the API controller destroy method|`Shomisha\Crudly\Developers\Crud\Api\Destroy\DestroyDeveloper`
+`api.controller.destroy.arguments`|Generates the arguments for the API destroy method|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\ImplicitBindArgumentsDeveloper`
+`api.controller.destroy.load`|Generates the code for loading entities inside the API destroy method|`Shomisha\Crudly\Developers\NullDeveloper`
+`api.controller.destroy.authorization`|Generates the code for running authorization within the API destroy method|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\InvokeAuthorizationDeveloper`
+`api.controller.destroy.main`|Generates the main code of the API destroy method|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\InvokeModelMethodDeveloper`
+`api.controller.destroy.response`|Generates the code returning the API destroy method response|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\ReturnNoContentDeveloper`
+`api.controller.force-delete`|Generates the API force delete method|`Shomisha\Crudly\Developers\Crud\Api\ForceDelete\ForceDeleteDeveloper`
+`api.controller.force-delete.arguments`|Generates the arguments for the API force delete method|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\ImplicitBindArgumentsDeveloper`
+`api.controller.force-delete.load`|Generates the code for loading entities within the API force delete method|`Shomisha\Crudly\Developers\NullDeveloper`
+`api.controller.force-delete.authorization`|Generates the code for running authorization within the API force delete method|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\InvokeAuthorizationDeveloper`
+`api.controller.force-delete.main`|Generates the main code of the API force delete method|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\InvokeModelMethodDeveloper`
+`api.controller.force-delete.response`|Generates the code returning the response of the API force delete method|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\ReturnNoContentDeveloper`
+`api.controller.restore`|Generates the API restore method|`Shomisha\Crudly\Developers\Crud\Api\Restore\RestoreDeveloper`
+`api.controller.restore.arguments`|Generates the arguments for the API restore method|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\ModelKeyArgumentDeveloper`
+`api.controller.restore.load`|Generates the code for loading entities inside the API restore method|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\Load\LoadByPrimaryKeyDeveloper`
+`api.controller.restore.authorization`|Generates code for running authorization within the API restore method|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\InvokeAuthorizationDeveloper`
+`api.controller.restore.main`|Generates the main code of the API restore method|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\InvokeModelMethodDeveloper`
+`api.controller.restore.response`|Generates the code returning the API restore method response|`Shomisha\Crudly\Developers\Crud\PartialDevelopers\ReturnNoContentDeveloper`
+`factory`|Generates the model factory|`Shomisha\Crudly\Developers\Factory\FactoryClassDeveloper`
+`factory.model-property`|Generates the `$model` property within the factory class|`Shomisha\Crudly\Developers\Factory\FactoryModelPropertyDeveloper`
+`factory.definition-method`|Generates the `definition()` method within the factory|`Shomisha\Crudly\Developers\Factory\DefinitionMethodDeveloper`
+`factory.definition-fields`|Generates the fields the `definition()` method returns|`Shomisha\Crudly\Developers\Factory\FactoryDefinitionFieldDeveloper`
 `web.tests`|description|`Shomisha\Crudly\Developers\Tests\Web\WebTestsDeveloper`
 `web.tests.helpers`|description|`Shomisha\Crudly\Developers\Tests\HelperMethodDevelopers\AuthenticateUserMethodDeveloper`, `Shomisha\Crudly\Developers\Tests\HelperMethodDevelopers\GetModelDataMethodDeveloper`
 `web.tests.helpers.routes`|description|`Shomisha\Crudly\Developers\Tests\HelperMethodDevelopers\RouteGetters\GetIndexRouteMethodDeveloper`, `Shomisha\Crudly\Developers\Tests\HelperMethodDevelopers\RouteGetters\GetShowRouteMethodDeveloper`, `Shomisha\Crudly\Developers\Tests\HelperMethodDevelopers\RouteGetters\GetCreateRouteMethodDeveloper`, `Shomisha\Crudly\Developers\Tests\HelperMethodDevelopers\RouteGetters\GetStoreRouteMethodDeveloper`, `Shomisha\Crudly\Developers\Tests\HelperMethodDevelopers\RouteGetters\GetEditRouteMethodDeveloper`, `Shomisha\Crudly\Developers\Tests\HelperMethodDevelopers\RouteGetters\GetUpdateRouteMethodDeveloper`, `Shomisha\Crudly\Developers\Tests\HelperMethodDevelopers\RouteGetters\GetDestroyRouteMethodDeveloper`, `Shomisha\Crudly\Developers\Tests\HelperMethodDevelopers\RouteGetters\GetForceDeleteRouteMethodDeveloper`, `Shomisha\Crudly\Developers\Tests\HelperMethodDevelopers\RouteGetters\GetRestoreRouteMethodDeveloper`
