@@ -1,7 +1,23 @@
 # Developers
 
+Developer classes are the foundation of Crudly. They are the ones that actually perform the generation of code for your CRUD systems. Crudly already comes prepacked with 184 developer implementations that generate all sorts of code, and the default configuration is able to get you started as soon as you install the package. However, if you want to alter the code Crudly generates, you can do so either by changing the preconfigured developers with some existing developers, or by changing them with your custom developer implementations. There are instructions and a reference on configuring your own developers in the [Configuration documentation page](https://github.com/shomisha/crudly/wiki/Configuration).
+
+When creating your own developers, you need to implement the [`Shomisha\Crudly\Contracts\Developer`](https://github.com/shomisha/crudly/blob/master/src/Contracts/Developer.php) interface. This contract prescribes two methods called `develop()` and `using()`. The `using()` method is used for providing parameters to your developers which they need during code generation and that method is implemented in the [`Shomisha\Crudly\Abstracts\Developer` abstract](https://github.com/shomisha/crudly/blob/master/src/Abstracts/Developer.php), so it's a better idea you extend that class instead of implementing the interface directly. 
+
+The other method, called `develop()`, is the one where code generation actually happens, and the one you have to manually implement if you're creating your own, custom developers. It accepts two arguments: an instance of the [`Shomisha\Crudly\Contracts\Specification`](https://github.com/shomisha/crudly/blob/master/src/Contracts/Specification.php) (which can be either [`CrudlySpecification`](https://github.com/shomisha/crudly/blob/master/src/Specifications/CrudlySpecification.php) or [`ModelPropertySpecification`](https://github.com/shomisha/crudly/blob/master/src/Specifications/ModelPropertySpecification.php)). It is required to return an instance of the [`Shomisha\Stubless\Contracts\Code`](https://github.com/shomisha/stubless/blob/master/src/Contracts/Code.php). This interface encompasses all of the code Stubless can generate. Make sure you check out the [Stubless documentation](https://github.com/shomisha/stubless/wiki) because you will need it to generate your own code.
+
+As stated, in addition to the Developer contract, Crudly also contains some abstract Developer classes which you can extend in order to gain access to some of their helper methods. Those classes are:
+
+- [`Developer`](https://github.com/shomisha/crudly/blob/master/src/Abstracts/Developer.php)
+- [`CrudDeveloper`](https://github.com/shomisha/crudly/blob/master/src/Developers/Crud/CrudDeveloper.php)
+- [`TestsDeveloper`](https://github.com/shomisha/crudly/blob/master/src/Developers/Tests/TestsDeveloper.php)
+
+Check out the source code of all of those abstracts to see which helper methods the can provide you with.
+
 
 ## Developer Reference
+
+Here's a list of all of the 184 developers with links to their source code, explanation on what they do and links to examples of what they generate.
 
 Developer|Description|Example
 ---|---|---
