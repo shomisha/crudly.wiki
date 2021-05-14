@@ -6,7 +6,7 @@ Crudly is composed of `Developer` and `DeveloperManager` classes. `Developer` cl
 
 Developers all have a method called `develop` which is required to return an instance of the `Shomisha\Stubless\Contracts\Code`. [Stubless](https://github.com/shomisha/stubless) is a package for generating PHP source code without using any stubs, and Crudly uses it to to generate all of the classes it generates. If you intend to implement your own developers, be sure to check out the [Stubless docs](https://github.com/shomisha/stubless/wiki) as you will need to use it to implement code generation in your custom developers. All developers have access to an instance of the `DeveloperManager` class that is in charge of them and can use that instance to delegate code generation to other developers.
 
-DeveloperManagers don't have a single method used, however their main task is reading the configuration, matching which developer is configured for which part of the code generation process and finally instantiating and returning that developer.
+DeveloperManagers don't have a single point of entry like Developers do, however their main task is reading the configuration, matching which developer is configured for which part of the code generation process and finally instantiating and returning that developer.
 
 ## Configurability
 
